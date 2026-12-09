@@ -105,6 +105,10 @@ Notizen des Autors. Er prüft und meldet Befunde mit Zeile und Vorschlag:
 3. Regeln aus Abschnitt 2: Aufbau, Länge, interne Links, keine Heilversprechen, keine internen Notizen.
 4. Suchabsicht: beantwortet der Artikel die Frage hinter dem Hauptkeyword besser als ein Standardtext?
 
+Zum Schluss jede Quellen-URL einmal abrufen (Status 200, richtige Seite). Für die erlaubten Hosts geht das
+mit `curl -sL -o /dev/null -w "%{http_code}\n" <url>`, sonst über das Web-Abruf-Werkzeug. Ein Link, der sich
+nicht abrufen lässt, fliegt raus.
+
 Befunde einarbeiten. Bei fachlichen Fehlern nach der Korrektur die betroffene Stelle noch einmal
 gegenlesen. Was sich nicht belegen lässt, fliegt raus.
 
