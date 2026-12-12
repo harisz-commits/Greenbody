@@ -10,7 +10,7 @@ Status: `offen`, `erledigt` (mit Datum und Datei), `gestrichen` (mit Grund).
 | 1 | intervallfasten 16 8 | 5400 | 29 | Ernährung | Intervallfasten 16:8: So funktioniert es | erledigt 09.12.2026, intervallfasten-16-8.html |
 | 2 | brust training zuhause | 1000 | 17 | Fitness | Brusttraining zuhause: die besten Übungen ohne Geräte | erledigt 10.12.2026, brusttraining-zuhause.html |
 | 3 | rem schlaf verbessern | 880 | 12 | Schlaf | REM-Schlaf verbessern: was wirklich hilft | erledigt 11.12.2026, rem-schlaf-verbessern.html |
-| 4 | ketose intervallfasten | 210 | 22 | Keto & Low Carb | Ketose und Intervallfasten kombinieren | offen |
+| 4 | ketose intervallfasten | 210 | 22 | Keto & Low Carb | Ketose und Intervallfasten kombinieren | erledigt 12.12.2026, ketose-und-intervallfasten.html |
 | 5 | mit protein abnehmen | 4400 | 34 | Ernährung | Mit Protein abnehmen: wie viel Eiweiß du brauchst | offen |
 | 6 | cardio training zuhause | 880 | 19 | Fitness | Cardio-Training zuhause: 8 Übungen ohne Geräte | offen |
 | 7 | wie man besser einschlafen kann | 590 | 35 | Schlaf | Besser einschlafen: 9 Dinge, die du heute Abend ändern kannst | offen |
