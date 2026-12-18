@@ -1,6 +1,6 @@
 # Täglicher Artikel für greenbody.de
 
-Ablauf für den täglichen Lauf (Termin „Greenbody Tagesartikel“). Ein Lauf = genau ein neuer Artikel.
+Ablauf für den täglichen Artikel. Ein Lauf = genau ein neuer Artikel. Rollen und Grenzen des Laufs: `tools/CHEF.md`.
 
 ## Vorab: läuft unbeaufsichtigt
 
