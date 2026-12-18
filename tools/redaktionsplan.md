@@ -13,7 +13,7 @@ Status: `offen`, `erledigt` (mit Datum und Datei), `gestrichen` (mit Grund).
 | 4 | ketose intervallfasten | 210 | 22 | Keto & Low Carb | Ketose und Intervallfasten kombinieren | erledigt 12.12.2026, ketose-und-intervallfasten.html |
 | 5 | mit protein abnehmen | 4400 | 34 | Ernährung | Mit Protein abnehmen: wie viel Eiweiß du brauchst | erledigt 13.12.2026, mit-protein-abnehmen.html |
 | 6 | cardio training zuhause | 880 | 19 | Fitness | Cardio-Training zuhause: 8 Übungen ohne Geräte | erledigt 14.12.2026, cardio-training-zuhause.html |
-| 7 | wie man besser einschlafen kann | 590 | 35 | Schlaf | Besser einschlafen: 9 Dinge, die du heute Abend ändern kannst | offen |
+| 7 | wie man besser einschlafen kann | 590 | 35 | Schlaf | Besser einschlafen: 9 Dinge, die du heute Abend ändern kannst | erledigt 18.12.2026, besser-einschlafen.html |
 | 8 | intervallfasten 14 10 | 1900 | 15 | Ernährung | Intervallfasten 14:10: die sanfte Variante | offen |
 | 9 | beine training zuhause | 880 | 22 | Fitness | Beintraining zuhause: Plan für starke Beine | offen |
 | 10 | frau muskelaufbau ernährung | 720 | 21 | Ernährung | Muskelaufbau für Frauen: die richtige Ernährung | offen |
