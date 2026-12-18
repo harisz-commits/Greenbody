@@ -28,6 +28,9 @@ Status: `offen`, `erledigt` (mit Datum und Datei), `gestrichen` (mit Grund).
 | 19 | ganzkörper training zuhause | 590 | 34 | Fitness | Ganzkörpertraining zuhause: Plan für 3 Tage pro Woche | offen |
 | 20 | intervallfasten frauen | 390 | 19 | Ernährung | Intervallfasten für Frauen: worauf du achten solltest | offen |
 
+Auf greenbody.de (WordPress) veröffentlicht am 18.12.2026: Nr. 2 bis 7, jeweils mit dem Datum aus der Spalte Status.
+Nr. 1 steht nur im Repo: unter `/c/intervallfasten-16-8/` gibt es auf der Live-Seite schon einen Beitrag vom 25.10.2026.
+
 Für Schlaf und Keto & Low Carb sind erst wenige Themen da: beim nächsten Nachfüllen gezielt dort suchen
 (Startbegriffe z. B. „tiefschlaf“, „durchschlafen“, „schlafhygiene“, „low carb frühstück“, „keto rezepte“,
 „low carb abendessen“).

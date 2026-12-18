@@ -7,7 +7,7 @@ Ablauf für den täglichen Lauf (Termin „Greenbody Tagesartikel“). Ein Lauf 
 Der Lauf startet abends ohne dass jemand zusieht. Deshalb nichts tun, was auf eine Freigabe wartet:
 Recherche über die Websuche und das Web-Abruf-Werkzeug, nicht über `curl` aus dem Container (das Netz
 der Umgebung ist eingeschränkt; erlaubt sind u. a. pubmed.ncbi.nlm.nih.gov, pmc.ncbi.nlm.nih.gov,
-www.cochrane.org, www.dge.de, jamanetwork.com und der Gemini-Bilder-Host). Keine neuen Netzwerk-
+www.cochrane.org, www.dge.de, jamanetwork.com, greenbody.de und der Gemini-Bilder-Host). Keine neuen Netzwerk-
 Freigaben anfragen. Ist eine Quelle nicht erreichbar, eine andere nehmen. Das gilt auch für die Unteragenten:
 diesen Absatz in deren Auftrag mitgeben.
 
@@ -16,6 +16,10 @@ diesen Absatz in deren Auftrag mitgeben.
 - `tools/redaktionsplan.md` öffnen und das oberste Thema mit Status `offen` nehmen.
   Die vier Rubriken sollen sich abwechseln: nicht zweimal hintereinander dieselbe Rubrik.
 - Vorher mit `ls content/` prüfen, dass es das Thema noch nicht gibt. Kein zweiter Artikel zum selben Hauptkeyword.
+- Zusätzlich die Live-Seite prüfen, dort stehen über 100 Beiträge, die es im Repo nicht gibt:
+  `curl -s "https://greenbody.de/wp-json/wp/v2/posts?per_page=100&page=1&_fields=slug,title"` (und `page=2`).
+  Gibt es zum Hauptkeyword schon einen Beitrag (z. B. `/c/hiit/`, `/c/intervallfasten-16-8/`), das Thema im
+  Plan auf `gestrichen` setzen (mit Grund) und das nächste nehmen.
 - Sind weniger als 5 Themen offen: mit Ubersuggest nachfüllen (siehe unten), mindestens 10 neue Zeilen.
 
 ### Ubersuggest
@@ -119,8 +123,18 @@ python3 tools/build.py
 python3 tools/check.py      # muss „alles in Ordnung“ melden
 ```
 
+- Auf greenbody.de veröffentlichen (WordPress, freigegeben von Haris am 18.12.2026):
+
+  ```bash
+  python3 tools/wp_post.py content/<slug>.html --alt "<kurze Bildbeschreibung>"
+  ```
+
+  Das lädt das Titelbild hoch und legt den Beitrag in der Kategorie „Blog“ unter `/c/<slug>/` an.
+  Der Login liegt in der Umgebung „Greenbody“ und wird automatisch mitgeschickt. Pro Tag genau ein
+  Beitrag: gibt es heute schon einen, mit `--date` auf den nächsten freien Tag legen (`--status future`).
+  Danach die Adresse einmal abrufen (Status 200) und prüfen, dass interne Links nicht ins Leere gehen.
 - Im Redaktionsplan das Thema auf `erledigt` setzen, mit Datum und Dateiname.
-- Commit („Neuer Artikel: <Titel>“) und Push auf den Arbeitsbranch. Der Push baut die Vorschau
-  (Branch `hostinger-preview`). Die Live-Version (`hostinger-live`) startet nur Haris von Hand.
+- Commit („Neuer Artikel: <Titel>“) und Push auf den Arbeitsbranch. Der Push baut zusätzlich die
+  Vorschau der statischen Seite (Branch `hostinger-preview`).
 - Schlägt etwas fehl (Limit, Werkzeug nicht erreichbar, Prüfung nicht bestanden): nichts Halbfertiges
   pushen, kurz melden.
