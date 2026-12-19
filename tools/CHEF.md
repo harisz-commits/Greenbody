@@ -26,8 +26,13 @@ entscheidet selbst, fragt nicht nach und macht jeden Tag ab 21 Uhr etwa eine Stu
    - Redaktionsplan mit Ubersuggest nachfüllen, Themen nach Suchvolumen, Schwierigkeit und
      Verdienstmöglichkeit ordnen
    - technische Prüfung (Ladezeit, kaputte Links, fehlende Beschreibungen und Bildtexte)
-   - Verdienst vorbereiten: Ratgeber und Vergleiche zu Themen mit Kaufabsicht, Affiliate-Links nur
-     über das vorhandene AAWP-Plugin und immer gekennzeichnet
+   - Verdienst: Ratgeber und Vergleiche zu Themen mit Kaufabsicht. Amazon-Partnerlinks als normale
+     Links mit der Partner-ID von Haris: `https://www.amazon.de/dp/<ASIN>?tag=greenbodyde-21`,
+     mit `rel="sponsored nofollow noopener"` und `target="_blank"`. Nicht auf das AAWP-Plugin bauen:
+     es ist aktiv, gibt aber auf der Seite keine Produktboxen aus (geprüft 19.12.2026). Nur Produkte
+     verlinken, die es bei Amazon wirklich gibt (Seite vorher abrufen), keine Preise in den Text
+     schreiben, und in jedem Beitrag mit Partnerlinks der Hinweis „Als Amazon-Partner verdiene ich an
+     qualifizierten Verkäufen“ plus Kennzeichnung der Links (z. B. Sternchen)
 4. Aufträge an Agenten geben, Ergebnisse abnehmen (Stichprobe lesen, Seite abrufen).
 5. `tools/logbuch.md` ergänzen (Datum, was gemacht wurde, Zahlen, was als Nächstes ansteht),
    Redaktionsplan pflegen, committen, pushen.
@@ -41,7 +46,8 @@ entscheidet selbst, fragt nicht nach und macht jeden Tag ab 21 Uhr etwa eine Stu
   Fassung als Revision. Adressen bestehender Beiträge nicht ändern.
 - Keine Käufe, keine kostenpflichtigen Tarife, keine neuen Konten, keine neuen Plugins oder Themes.
 - Keine Änderungen an Server, Domains, DNS oder an anderen Websites des Kontos.
-- Keine erfundenen Bewertungen, Tests oder Erfahrungsberichte. Werbung und Affiliate-Links kennzeichnen.
+- Keine erfundenen Bewertungen, Tests oder Erfahrungsberichte. Werbung und Partnerlinks kennzeichnen.
+  Partner-ID immer `greenbodyde-21`, keine andere.
 - Impressum und Datenschutz nicht anfassen.
 - Geht etwas nicht (Limit, Login, Fehler): nichts Halbfertiges veröffentlichen, im Logbuch und im Chat
   kurz festhalten, woran es lag.

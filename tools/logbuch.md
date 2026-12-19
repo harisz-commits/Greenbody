@@ -13,7 +13,11 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Stand Live-Seite: rund 117 Beiträge, alle in der Kategorie „Blog“. Kein SEO-Plugin aktiv, AAWP
   (Amazon-Affiliate) ist aktiv.
 
+- 19.12.: Amazon-Partner-ID von Haris ist `greenbodyde-21`. Die Live-Seite nutzt sie schon (Fitness-Uhren-
+  Ratgeber: 20 Amazon-Links, alle mit dieser ID). AAWP gibt keine Produktboxen aus, also normale Links nehmen.
+
 Als Nächstes:
+- Die rund 30 Beiträge mit Amazon-Links durchgehen: stimmen die Links noch, ist der Partner-Hinweis da?
 - Redaktionsplan gegen die Live-Beiträge abgleichen und Doppelungen streichen (z. B. HIIT, 16:8-Varianten prüfen).
 - Ubersuggest-Projekt für greenbody.de ansehen oder anlegen, Rankings als Ausgangswert notieren.
 - Prüfen, welche der Oktober-Beiträge schon ranken und welche eine Auffrischung brauchen.

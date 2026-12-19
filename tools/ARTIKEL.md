@@ -79,7 +79,9 @@ Fachliche Regeln (Gesundheitsthemen, hier wird genau hingeschaut):
 - Keine Heilversprechen, keine Diagnosen, keine Dosierungsempfehlungen für Medikamente. Wo es passt,
   ein Satz, für wen das Thema nicht geeignet ist (Schwangere, Vorerkrankungen, Essstörungen) und dass
   im Zweifel ärztlicher Rat sinnvoll ist.
-- Keine Affiliate-Links, keine Produktempfehlungen mit Markennamen.
+- In normalen Wissensartikeln keine Partnerlinks und keine Produktempfehlungen mit Markennamen.
+  Ausnahme: Ratgeber und Vergleiche, die der Planer ausdrücklich als Kaufberatung beauftragt.
+  Dafür gelten die Regeln für Amazon-Partnerlinks in `tools/CHEF.md`.
 - Keine internen Notizen im Text („laut Recherche“, „Keyword“, „SEO“, „KI“).
 
 ## 3. Titelbild (Gemini)
