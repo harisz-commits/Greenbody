@@ -25,8 +25,19 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Stand danach: 100 Partnerlinks. Stichprobe von vier Beiträgen auf der Live-Seite: alle Links richtig, kein amzn.to.
 - Nicht prüfbar: Amazon hat 74 von 79 Adressen für automatische Abrufe gesperrt. Ob die Suchlinks passende Treffer zeigen, ist offen (gesehen und in Ordnung nur Garmin CIRQA, Oura Ring 4, FreeStyle-Keton-Teststreifen).
 
+## 19.12.2026 – Tageslauf
+
+- Online: „Intervallfasten 14:10: Die sanfte Variante" (Keyword „intervallfasten 14 10", 1900 Suchen, sd 15), https://greenbody.de/c/intervallfasten-14-10/ (ID 938). Autor-Agent, unabhängiger Prüf-Agent (u. a. Teilnehmerzahl der Feuerwehrstudie korrigiert, Aussagen entschärft), Titelbild Gemini im ersten Versuch.
+- Amazon-Nacharbeit: Pflichtsatz in 28 Beiträgen vor den FAQ-Abschnitt verschoben, steht nicht mehr im FAQ-JSON-LD. muskelaufbau-zuhause und jojo-effekt haben keine FAQ-Daten, unverändert.
+- „Madigan (2015)" in abnehmen-was-hilft: Der Link kommt aus gespeicherten Quellendaten des Themes, per REST nicht erreichbar. Haris muss ihn im Backend auf https://pubmed.ncbi.nlm.nih.gov/26293454/ ändern.
+- Ausgangswerte Ubersuggest (Deutschland): 273 Suchbegriffe in den Top 100 (fast alle Platz 50–95), geschätzt 3 Besucher/Monat, Domain-Autorität 2, 35 Backlinks von 25 Domains. Beste Plätze: „besseres schlafen" 17 (1900 Suchen, /c/besser-schlafen-die-besten-tipps/), „ketorechner" 15 (390, Startseite), „ketonwerte messen" 31 (/ketose/), „high protein low carb rezepte" 52 (1900, /c/rezepte/).
+- Ubersuggest-Projekt für greenbody.de geht nicht: Tarif erlaubt ein Projekt, belegt durch finvallo.com (nicht anfassen). Rankings über `domain_keywords` verfolgen.
+- check.py prüft interne Links nur gegen `content/`: Links auf Beiträge, die nur live existieren, fallen durch. Deshalb hat der neue Artikel nur drei interne Links.
+
 Als Nächstes:
-- Amazon-Nacharbeit (siehe Eintrag 19.12.): Pflichtsatz landet bei Beiträgen mit FAQ am Ende in der letzten FAQ-Antwort der strukturierten Daten (JSON-LD), Platzierung ändern; Quellenliste des Themes in abnehmen-was-hilft verlinkt „Madigan (2015)" auf einen Amazon-Suchlink; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle; Suchlinks konnten nicht gegen Amazon geprüft werden (Amazon sperrt Abrufe).
-- Redaktionsplan gegen die Live-Beiträge abgleichen und Doppelungen streichen (z. B. HIIT, 16:8-Varianten prüfen).
-- Ubersuggest-Projekt für greenbody.de ansehen oder anlegen, Rankings als Ausgangswert notieren.
-- Prüfen, welche der Oktober-Beiträge schon ranken und welche eine Auffrischung brauchen.
+- Auffrischen: /c/besser-schlafen-die-besten-tipps/ (Platz 17 für „besseres schlafen", 1900 Suchen): Titel, Einstieg, Aktualität, interne Links von den neuen Schlaf-Beiträgen.
+- Startseite/Keto-Rechner: „ketorechner" steht auf Platz 15 mit der Startseite statt /keto-rechner/. Interne Links mit diesem Ankertext auf den Rechner setzen.
+- check.py so erweitern, dass interne Links auch gegen die Live-Seite gelten (Liste der Live-Slugs), dann in neuen Artikeln mehr intern verlinken.
+- Redaktionsplan: Schlaf und Keto & Low Carb mit Ubersuggest nachfüllen; 16:8-nahe Themen (#14 Zeiten) gegen /c/intervallfasten/ prüfen.
+- Offen bei Haris: Madigan-Quellenlink im Backend; Suchlinks zu 2026er-Modellen im Browser ansehen; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Morgen dran: #9 Beintraining zuhause (Fitness).
