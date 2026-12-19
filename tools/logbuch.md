@@ -16,8 +16,17 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - 19.12.: Amazon-Partner-ID von Haris ist `greenbodyde-21`. Die Live-Seite nutzt sie schon (Fitness-Uhren-
   Ratgeber: 20 Amazon-Links, alle mit dieser ID). AAWP gibt keine Produktboxen aus, also normale Links nehmen.
 
+## 19.12.2026 – Amazon-Links geprüft und korrigiert
+
+- Bestand: 31 Inhalte (28 Beiträge, 3 Seiten) mit 103 Partnerlinks, fast nur Suchlinks (`/s?k=`), kein AAWP, keine `/dp/`-Links.
+- Geändert in 30 Inhalten (alles außer /datenschutz/): alle Partnerlinks haben jetzt `tag=greenbodyde-21`, `target="_blank"`, `rel="sponsored nofollow noopener"`; am Ende steht der Absatz „* Partnerlink. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen."
+- besser-schlafen-die-besten-tipps: zwei amzn.to-Kurzlinks liefen auf die fremde ID `greenbody-schlaf-21`, ersetzt durch Suchlinks „Beurer Tageslichtlampe" (+ „kompakt").
+- Entfernt, weil Amazon das Produkt nicht führt: GlucoMen areo GK (ketose-messgeraet, 2x, Text verweist jetzt auf Apotheken), eufy Smart Scale P3 (koerperfettwaage).
+- Stand danach: 100 Partnerlinks. Stichprobe von vier Beiträgen auf der Live-Seite: alle Links richtig, kein amzn.to.
+- Nicht prüfbar: Amazon hat 74 von 79 Adressen für automatische Abrufe gesperrt. Ob die Suchlinks passende Treffer zeigen, ist offen (gesehen und in Ordnung nur Garmin CIRQA, Oura Ring 4, FreeStyle-Keton-Teststreifen).
+
 Als Nächstes:
-- Die rund 30 Beiträge mit Amazon-Links durchgehen: stimmen die Links noch, ist der Partner-Hinweis da?
+- Amazon-Nacharbeit (siehe Eintrag 19.12.): Pflichtsatz landet bei Beiträgen mit FAQ am Ende in der letzten FAQ-Antwort der strukturierten Daten (JSON-LD), Platzierung ändern; Quellenliste des Themes in abnehmen-was-hilft verlinkt „Madigan (2015)" auf einen Amazon-Suchlink; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle; Suchlinks konnten nicht gegen Amazon geprüft werden (Amazon sperrt Abrufe).
 - Redaktionsplan gegen die Live-Beiträge abgleichen und Doppelungen streichen (z. B. HIIT, 16:8-Varianten prüfen).
 - Ubersuggest-Projekt für greenbody.de ansehen oder anlegen, Rankings als Ausgangswert notieren.
 - Prüfen, welche der Oktober-Beiträge schon ranken und welche eine Auffrischung brauchen.
