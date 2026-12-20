@@ -34,10 +34,18 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Ubersuggest-Projekt für greenbody.de geht nicht: Tarif erlaubt ein Projekt, belegt durch finvallo.com (nicht anfassen). Rankings über `domain_keywords` verfolgen.
 - check.py prüft interne Links nur gegen `content/`: Links auf Beiträge, die nur live existieren, fallen durch. Deshalb hat der neue Artikel nur drei interne Links.
 
+## 20.12.2026 – Tageslauf
+
+- Online: „Beintraining zuhause: Plan für starke Beine" (Keyword „beine training zuhause", 880 Suchen, sd 22), https://greenbody.de/c/beintraining-zuhause/ (ID 942). Prüfer hat zwei Studienaussagen korrigiert (Ralston 2018 zur Trainingshäufigkeit, Nunes 2024 zum Nordic Curl) und Unbelegtes entschärft.
+- Aufgefrischt: /c/besser-schlafen-die-besten-tipps/ (Platz 17 für „besseres schlafen"): sechs interne Links zu den Schlaf-Beiträgen, zwei neue FAQ-Fragen (jetzt 8), Excerpt gesetzt (war leer). Der Beitrag war am 19.12. schon inhaltlich überarbeitet, fachlich nichts zu korrigieren. Ranking frühestens in 2 bis 4 Wochen wieder ansehen.
+- Technik: `tools/live_slugs.py` schreibt alle Live-Adressen nach `tools/live_urls.txt` (138), `check.py` akzeptiert interne Links darauf. Vor jedem Artikel einmal laufen lassen.
+- Merker: PubMed zeigt dem Container nur eine Browserprüfung, PMC geht meist nach Wiederholung. Agenten sollen PMC-Volltexte nehmen.
+- Offen aus der Auffrischung: Im Arzt-Abschnitt von „Besser schlafen" steht „mindestens einen Monat" als Grenze für Insomnie (ICD-10); neuere Kriterien nennen drei Monate. Gegen die S3-Leitlinie prüfen, sobald eine lesbare Quelle da ist.
+
 Als Nächstes:
-- Auffrischen: /c/besser-schlafen-die-besten-tipps/ (Platz 17 für „besseres schlafen", 1900 Suchen): Titel, Einstieg, Aktualität, interne Links von den neuen Schlaf-Beiträgen.
-- Startseite/Keto-Rechner: „ketorechner" steht auf Platz 15 mit der Startseite statt /keto-rechner/. Interne Links mit diesem Ankertext auf den Rechner setzen.
-- check.py so erweitern, dass interne Links auch gegen die Live-Seite gelten (Liste der Live-Slugs), dann in neuen Artikeln mehr intern verlinken.
-- Redaktionsplan: Schlaf und Keto & Low Carb mit Ubersuggest nachfüllen; 16:8-nahe Themen (#14 Zeiten) gegen /c/intervallfasten/ prüfen.
+- Morgen dran: #10 Muskelaufbau für Frauen: die richtige Ernährung (Ernährung). Vorher gegen /c/muskelaufbau-ernaehrung/ abgrenzen (eigener Blickwinkel, dorthin verlinken).
+- Keto-Rechner: „ketorechner" steht auf Platz 15 mit der Startseite statt /keto-rechner/. Interne Links mit diesem Ankertext auf den Rechner setzen (aus Keto-Beiträgen).
+- Redaktionsplan: Schlaf und Keto & Low Carb mit Ubersuggest nachfüllen; #14 „intervallfasten zeiten" gegen /c/intervallfasten/ prüfen.
+- Interne Links: die sieben neuen Beiträge vom Dezember aus passenden älteren Beiträgen verlinken.
+- Rankings am 27.12. wieder mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
 - Offen bei Haris: Madigan-Quellenlink im Backend; Suchlinks zu 2026er-Modellen im Browser ansehen; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
-- Morgen dran: #9 Beintraining zuhause (Fitness).

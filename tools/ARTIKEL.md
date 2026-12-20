@@ -66,6 +66,8 @@ Vorgaben für den Text:
 - Das Titelbild baut das Layout automatisch über dem Text ein. Im Text kein `<img>` dafür setzen.
 - 2 bis 4 interne Links auf passende vorhandene Artikel (Adresse aus dem `url`-Feld der Datei, z. B.
   `<a href="/ketose/">Ketose</a>`). Nur Links auf Seiten, die es gibt.
+  Vor dem Schreiben `python3 tools/live_slugs.py` laufen lassen: interne Links dürfen auch auf alle
+  Adressen aus `tools/live_urls.txt` zeigen (Beiträge und Seiten der Live-Seite, z. B. `/c/hiit/`, `/keto-rechner/`).
 - Erlaubtes HTML: `p, h2, h3, ul, ol, li, strong, em, a, table, thead, tbody, tr, th, td, blockquote`.
   Keine Inline-Styles, keine Skripte.
 

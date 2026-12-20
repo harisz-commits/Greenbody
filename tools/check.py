@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 IMG = ROOT / "assets" / "img"
 SITE = ROOT / "site"
+LIVE = ROOT / "tools" / "live_urls.txt"
 
 NEU_AB = "2026-12-01"
 CATEGORIES = {"Ernährung", "Keto & Low Carb", "Fitness", "Schlaf"}
@@ -67,6 +68,9 @@ def main():
             err(name, f"Bild assets/img/{meta['image']} fehlt")
 
     known = set(urls) | {"/", "/blog/", "/impressum/", "/datenschutz/"}
+    # Adressen der Live-Seite (tools/live_slugs.py), falls vorhanden
+    if LIVE.exists():
+        known |= {l.strip() for l in LIVE.read_text().splitlines() if l.strip()}
     for name, meta, body in items:
         for href in re.findall(r'href="(/[^"#]*)', body):
             if href.startswith("/assets/"):
