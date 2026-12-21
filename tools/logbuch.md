@@ -42,10 +42,16 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Merker: PubMed zeigt dem Container nur eine Browserprüfung, PMC geht meist nach Wiederholung. Agenten sollen PMC-Volltexte nehmen.
 - Offen aus der Auffrischung: Im Arzt-Abschnitt von „Besser schlafen" steht „mindestens einen Monat" als Grenze für Insomnie (ICD-10); neuere Kriterien nennen drei Monate. Gegen die S3-Leitlinie prüfen, sobald eine lesbare Quelle da ist.
 
+## 21.12.2026 – Tageslauf
+
+- Online: „Muskelaufbau für Frauen: die richtige Ernährung" (Keyword „frau muskelaufbau ernährung", 720 Suchen, sd 21), https://greenbody.de/c/muskelaufbau-frauen-ernaehrung/ (ID 967). Prüfer hat u. a. die Einordnung von Iraki 2019 (gilt für Bodybuilder in der Aufbauphase), Aussagen zu Zyklus und Rekomposition und das Rechenbeispiel zur Energieverfügbarkeit entschärft. 8 Quellen statt 6, vom Planer zugelassen.
+- Interne Links: 22 ältere Inhalte (19 Beiträge, 3 Seiten) verlinken je einmal auf einen der acht Dezember-Beiträge (18 Links) oder auf /keto-rechner/ (4 Links). Der Rechner war schon aus sieben Inhalten verlinkt. Bericht: scratchpad links/bericht.md (flüchtig).
+- Redaktionsplan: 14 neue Themen (Nr. 22 bis 35, je mit verwandten Suchbegriffen), Reihenfolge Ernährung, Schlaf, Fitness, Keto im Wechsel. Größte: kniebeugen 22200, low carb abendessen 9900, low carb frühstück 6600. Nr. 14 „intervallfasten zeiten" gestrichen (Abschnitt in /c/intervallfasten/).
+- Ubersuggest: 3 von 150 Berichten am Tag verbraucht.
+
 Als Nächstes:
-- Morgen dran: #10 Muskelaufbau für Frauen: die richtige Ernährung (Ernährung). Vorher gegen /c/muskelaufbau-ernaehrung/ abgrenzen (eigener Blickwinkel, dorthin verlinken).
-- Keto-Rechner: „ketorechner" steht auf Platz 15 mit der Startseite statt /keto-rechner/. Interne Links mit diesem Ankertext auf den Rechner setzen (aus Keto-Beiträgen).
-- Redaktionsplan: Schlaf und Keto & Low Carb mit Ubersuggest nachfüllen; #14 „intervallfasten zeiten" gegen /c/intervallfasten/ prüfen.
-- Interne Links: die sieben neuen Beiträge vom Dezember aus passenden älteren Beiträgen verlinken.
-- Rankings am 27.12. wieder mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
+- Morgen dran: #22 Schlafhygiene (Schlaf, 2900 Suchen, sd 11). Gegen /c/besser-schlafen-die-besten-tipps/ abgrenzen (Hinweis unter der Plantabelle).
+- Erster Kaufratgeber fürs Geldverdienen planen: Thema mit Kaufabsicht aus dem Bestand wählen (z. B. Körperfettwaage, Fitness-Tracker, Tageslichtlampe), Ubersuggest-Zahlen holen. Haken: Amazon-Produktseiten lassen sich aus dem Container nicht abrufen, die CHEF-Regel „Seite vorher abrufen" ist so nicht erfüllbar. Bis dahin nur Suchlinks wie im Bestand.
+- Rankings am 27.12. mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
+- „Besser schlafen": Insomnie-Grenze (ein Monat vs. drei Monate) gegen Leitlinie prüfen.
 - Offen bei Haris: Madigan-Quellenlink im Backend; Suchlinks zu 2026er-Modellen im Browser ansehen; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.

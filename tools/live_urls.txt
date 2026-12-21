@@ -12,6 +12,7 @@
 /c/ashwagandha/
 /c/ballaststoffe/
 /c/bauchfett-verlieren/
+/c/beintraining-zuhause/
 /c/besser-einschlafen/
 /c/besser-schlafen-die-besten-tipps/
 /c/blumenkohlreis/
@@ -78,6 +79,7 @@
 /c/mit-protein-abnehmen/
 /c/mittagsschlaefchen-gefaellig/
 /c/muskelaufbau-ernaehrung/
+/c/muskelaufbau-frauen-ernaehrung/
 /c/muskelaufbau-zuhause/
 /c/muskelkater/
 /c/nahrungsergaenzungsmittel/
