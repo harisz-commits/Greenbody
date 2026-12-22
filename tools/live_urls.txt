@@ -99,6 +99,7 @@
 /c/ruecken-staerken/
 /c/saettigende-lebensmittel/
 /c/schlafen-bei-hitze/
+/c/schlafhygiene/
 /c/schlafphasen/
 /c/schnarchen/
 /c/schnell-einschlafen/

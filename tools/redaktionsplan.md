@@ -17,7 +17,7 @@ Status: `offen`, `erledigt` (mit Datum und Datei), `gestrichen` (mit Grund).
 | 8 | intervallfasten 14 10 | 1900 | 15 | Ernährung | Intervallfasten 14:10: die sanfte Variante | erledigt 19.12.2026, intervallfasten-14-10.html |
 | 9 | beine training zuhause | 880 | 22 | Fitness | Beintraining zuhause: Plan für starke Beine | erledigt 20.12.2026, beintraining-zuhause.html |
 | 10 | frau muskelaufbau ernährung | 720 | 21 | Ernährung | Muskelaufbau für Frauen: die richtige Ernährung | erledigt 21.12.2026, muskelaufbau-frauen-ernaehrung.html |
-| 22 | schlafhygiene | 2900 | 11 | Schlaf | Schlafhygiene: 10 Regeln für besseren Schlaf | offen |
+| 22 | schlafhygiene | 2900 | 11 | Schlaf | Schlafhygiene: 10 Regeln für besseren Schlaf | erledigt 22.12.2026, schlafhygiene.html |
 | 11 | schulter training zuhause | 720 | 18 | Fitness | Schultertraining zuhause: Übungen mit und ohne Hanteln | offen |
 | 21 | high protein low carb rezepte | 1900 | 16 | Keto & Low Carb | High Protein Low Carb: 12 Rezepte für jeden Tag | offen (Rezepte-Übersicht steht dafür schon auf Platz 52; aus den vorhandenen Rezept-Beiträgen verlinken) |
 | 12 | intervallfasten kaffee | 590 | 31 | Ernährung | Kaffee beim Intervallfasten: was erlaubt ist | offen |
@@ -63,5 +63,5 @@ Verwandte Suchbegriffe und Fragen zu den neuen Themen (Ubersuggest, 21.12.2026; 
 Geprüft und nicht aufgenommen: tiefschlaf und „wie viel tiefschlaf ist normal“ (deckt /c/schlafphasen/ ab), powernap (deckt /c/mittagsschlaefchen-gefaellig/ ab), ballaststoffreiche lebensmittel (deckt /c/ballaststoffe/ ab), einschlafhilfe (überwiegend Produktsuche, Überschneidung mit /c/schnell-einschlafen/), keto rezepte (sd 29, Überschneidung mit /c/rezepte/), 4 7 8 atemtechnik (sd 31).
 
 Auf greenbody.de (WordPress) veröffentlicht am 18.12.2026: Nr. 2 bis 7, jeweils mit dem Datum aus der Spalte Status.
-Nr. 8 am 19.12.2026 veröffentlicht, Nr. 9 am 20.12.2026, Nr. 10 am 21.12.2026.
+Nr. 8 am 19.12.2026 veröffentlicht, Nr. 9 am 20.12.2026, Nr. 10 am 21.12.2026, Nr. 22 am 22.12.2026.
 Nr. 1 steht nur im Repo: unter `/c/intervallfasten-16-8/` gibt es auf der Live-Seite schon einen Beitrag vom 25.10.2026.

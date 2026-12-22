@@ -49,9 +49,15 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Redaktionsplan: 14 neue Themen (Nr. 22 bis 35, je mit verwandten Suchbegriffen), Reihenfolge Ernährung, Schlaf, Fitness, Keto im Wechsel. Größte: kniebeugen 22200, low carb abendessen 9900, low carb frühstück 6600. Nr. 14 „intervallfasten zeiten" gestrichen (Abschnitt in /c/intervallfasten/).
 - Ubersuggest: 3 von 150 Berichten am Tag verbraucht.
 
+## 22.12.2026 – Tageslauf
+
+- Online: „Schlafhygiene: 10 Regeln für besseren Schlaf" (Keyword „schlafhygiene", 2900 Suchen, sd 11), https://greenbody.de/c/schlafhygiene/. Prüfer hat zwei Quellen ersetzt (die PMC-Seite des Ärzteblatt-Artikels PMC10840130 zeigt einen fremden Abstract, nicht mehr verlinken), Unbelegtes gestrichen und mehrere Aussagen auf den Stand der Studien zurückgenommen.
+- „Besser schlafen" (Post 90): Insomnie-Definition korrigiert (drei Nächte pro Woche über drei Monate, Beleg Edinger 2021, PMC7853211), mit Hinweis, nicht so lange mit dem Arztbesuch zu warten.
+- Kaufratgeber: Entscheidungsgrundlage in `tools/kaufratgeber.md` (10 Themen). Top 3: Walking Pad (9900 Suchen, sd 12), verstellbare Kurzhanteln (6600, sd 21), Klimmzugstange Türrahmen (14800, sd 22). Seite 1 für die Hauptbegriffe ist mit Autorität 2 vorerst unwahrscheinlich, Einstieg über Unterbegriffe. Format: Kaufberatung mit Hinweis „nicht selbst getestet", kein „Test" im Titel, nur Amazon-Suchlinks.
+- Entschieden: erster Kaufratgeber wird das Walking Pad, als Tagesbeitrag am 23.12.
+
 Als Nächstes:
-- Morgen dran: #22 Schlafhygiene (Schlaf, 2900 Suchen, sd 11). Gegen /c/besser-schlafen-die-besten-tipps/ abgrenzen (Hinweis unter der Plantabelle).
-- Erster Kaufratgeber fürs Geldverdienen planen: Thema mit Kaufabsicht aus dem Bestand wählen (z. B. Körperfettwaage, Fitness-Tracker, Tageslichtlampe), Ubersuggest-Zahlen holen. Haken: Amazon-Produktseiten lassen sich aus dem Container nicht abrufen, die CHEF-Regel „Seite vorher abrufen" ist so nicht erfüllbar. Bis dahin nur Suchlinks wie im Bestand.
+- Morgen dran (23.12.): Kaufberatung Walking Pad nach `tools/kaufratgeber.md` (type ratgeber, Rubrik Fitness), statt des nächsten Planthemas. Regeln: CHEF.md Amazon-Abschnitt, Pflichtsatz, Sternchen, keine Preise, keine erfundenen Tests; technische Angaben nur aus aufgerufenen Quellen. Von /c/schritte-pro-tag/ und /c/abnehmen-ohne-sport/ verlinken.
+- Danach weiter im Plan: #11 Schultertraining zuhause.
 - Rankings am 27.12. mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
-- „Besser schlafen": Insomnie-Grenze (ein Monat vs. drei Monate) gegen Leitlinie prüfen.
-- Offen bei Haris: Madigan-Quellenlink im Backend; Suchlinks zu 2026er-Modellen im Browser ansehen; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Offen bei Haris: Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto nachsehen; Madigan-Quellenlink im Backend; Suchlinks zu 2026er-Modellen im Browser ansehen; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
