@@ -84,6 +84,11 @@ Fachliche Regeln (Gesundheitsthemen, hier wird genau hingeschaut):
 - In normalen Wissensartikeln keine Partnerlinks und keine Produktempfehlungen mit Markennamen.
   Ausnahme: Ratgeber und Vergleiche, die der Planer ausdrücklich als Kaufberatung beauftragt.
   Dafür gelten die Regeln für Amazon-Partnerlinks in `tools/CHEF.md`.
+  Solche Beiträge bekommen im Kopf `type: ratgeber`, nur dort lässt `tools/check.py` Amazon-Links zu:
+  höchstens 8, der Linktext endet mit einem Sternchen (`*`), sie zählen nicht als Quellen. Der Pflichtsatz
+  „Als Amazon-Partner verdiene ich an qualifizierten Verkäufen“ steht genau einmal, als eigener Absatz direkt
+  vor `<h2 id="haeufige-fragen">` (nicht im FAQ-Teil). Der Text muss außerdem den Hinweis „nicht selbst
+  getestet“ enthalten.
 - Keine internen Notizen im Text („laut Recherche“, „Keyword“, „SEO“, „KI“).
 
 ## 3. Titelbild (Gemini)

@@ -9,7 +9,10 @@ Die aus WordPress uebernommenen Texte werden nur auf Grundlegendes geprueft.
 """
 import re
 import sys
+from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -21,6 +24,14 @@ NEU_AB = "2026-12-01"
 CATEGORIES = {"Ernährung", "Keto & Low Carb", "Fitness", "Schlaf"}
 KEYS = ["title", "url", "type", "category", "date", "updated", "image", "description"]
 INTERN = re.compile(r"laut recherche|keyword|\bseo\b|\bki\b|chatgpt|sprachmodell|lorem ipsum|todo|xxx", re.I)
+
+# Amazon-Partnerlinks, nur erlaubt bei "type: ratgeber" (siehe tools/ARTIKEL.md)
+AMAZON_URL = "https://www.amazon.de/"
+AMAZON_TAG = "greenbodyde-21"
+AMAZON_REL = "sponsored nofollow noopener"
+AMAZON_MAX = 8
+AMAZON_SATZ = "Als Amazon-Partner verdiene ich an qualifizierten Verkäufen"
+AMAZON_HINWEIS = "nicht selbst getestet"
 
 errors = []
 
@@ -36,6 +47,83 @@ def parse(path):
         return None, raw
     meta = dict(line.split(": ", 1) for line in m.group(1).splitlines() if ": " in line)
     return meta, raw[m.end():]
+
+
+class Links(HTMLParser):
+    """Sammelt alle <a>-Tags als (Attribute, Linktext)."""
+
+    def __init__(self, html):
+        super().__init__()
+        self.links = []
+        self.offen = False
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.links.append([{k: v or "" for k, v in attrs}, ""])
+            self.offen = True
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.offen = False
+
+    def handle_data(self, data):
+        if self.offen:
+            self.links[-1][1] += data
+
+
+def host(href):
+    try:
+        return (urlsplit(href.strip()).hostname or "").lower()
+    except ValueError:
+        return ""
+
+
+def is_amazon(href):
+    """Amazon-Adresse (amazon.de, amazon.com, amzn.to ...), nicht z. B. aboutamazon.de."""
+    return bool({"amazon", "amzn"} & set(host(href).split(".")))
+
+
+def plain(html):
+    """Reiner Text ohne Tags, Leerraum vereinheitlicht."""
+    return " ".join(unescape(re.sub(r"<[^>]+>", " ", html)).split())
+
+
+def check_amazon(name, body):
+    """Regeln fuer Partnerlinks in Kaufratgebern (type: ratgeber)."""
+    if "amzn.to" in body.lower():
+        err(name, f"Kurzlink amzn.to ist verboten, nur {AMAZON_URL}...")
+    links = [(a, " ".join(t.split())) for a, t in Links(body).links if is_amazon(a.get("href", ""))]
+    if len(links) > AMAZON_MAX:
+        err(name, f"{len(links)} Amazon-Links (höchstens {AMAZON_MAX})")
+    for nr, (a, linktext) in enumerate(links, 1):
+        href = a["href"].strip()
+        if host(href) == "amzn.to":
+            continue        # schon oben gemeldet
+        wo = f"Amazon-Link {nr} („{linktext}“)"
+        if not href.startswith(AMAZON_URL):
+            err(name, f"{wo}: Adresse muss mit {AMAZON_URL} beginnen, ist '{href}'")
+        tags = parse_qs(urlsplit(href).query, keep_blank_values=True).get("tag", [])
+        if tags != [AMAZON_TAG]:
+            ist = "fehlt" if not tags else f"ist '{', '.join(tags)}'"
+            err(name, f"{wo}: Partner-ID muss genau einmal tag={AMAZON_TAG} sein, {ist}")
+        if a.get("rel") != AMAZON_REL:
+            err(name, f'{wo}: rel="{AMAZON_REL}" fehlt oder ist anders')
+        if a.get("target") != "_blank":
+            err(name, f'{wo}: target="_blank" fehlt')
+        if not linktext.endswith("*"):
+            err(name, f"{wo}: Linktext muss mit * enden")
+
+    text = plain(body)
+    n = text.count(AMAZON_SATZ)
+    if n != 1:
+        err(name, f"Pflichtsatz „{AMAZON_SATZ}“ muss genau einmal vorkommen, gefunden: {n}")
+    faq = re.search(r'<h2[^>]*\bid="haeufige-fragen"', body)
+    if n and faq and AMAZON_SATZ in plain(body[faq.start():]):
+        err(name, 'Pflichtsatz zu Amazon muss vor <h2 id="haeufige-fragen"> stehen')
+    if AMAZON_HINWEIS not in text.lower():
+        err(name, f"Hinweis „{AMAZON_HINWEIS}“ fehlt")
 
 
 def main():
@@ -114,9 +202,14 @@ def main():
         if len(set(intern)) < 2:
             err(name, "weniger als 2 interne Links")
         extern = re.findall(r'href="(https?://[^"]+)"', body)
+        ratgeber = meta.get("type") == "ratgeber"
+        if ratgeber:
+            extern = [h for h in extern if not is_amazon(unescape(h))]
         if len(set(extern)) < 3:
             err(name, "weniger als 3 Quellen-Links")
-        if "amazon." in body or "amzn.to" in body:
+        if ratgeber:
+            check_amazon(name, body)
+        elif "amazon." in body or "amzn.to" in body:
             err(name, "Affiliate-Link im Text")
         if re.search(r"<(script|style|img|iframe)\b|\sstyle=", body):
             err(name, "nicht erlaubtes HTML (script, style, img, iframe, Inline-Style)")
