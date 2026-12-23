@@ -64,4 +64,5 @@ Geprüft und nicht aufgenommen: tiefschlaf und „wie viel tiefschlaf ist normal
 
 Auf greenbody.de (WordPress) veröffentlicht am 18.12.2026: Nr. 2 bis 7, jeweils mit dem Datum aus der Spalte Status.
 Nr. 8 am 19.12.2026 veröffentlicht, Nr. 9 am 20.12.2026, Nr. 10 am 21.12.2026, Nr. 22 am 22.12.2026.
+Außer der Reihe am 23.12.2026: Kaufberatung walking-pad-kaufen.html (siehe tools/kaufratgeber.md).
 Nr. 1 steht nur im Repo: unter `/c/intervallfasten-16-8/` gibt es auf der Live-Seite schon einen Beitrag vom 25.10.2026.

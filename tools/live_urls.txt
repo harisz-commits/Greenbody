@@ -112,6 +112,7 @@
 /c/vegane-ernaehrung/
 /c/vitamin-b12/
 /c/vitamin-d/
+/c/walking-pad-kaufen/
 /c/wasser-trinken/
 /c/welches-ist-das-richtige-protein/
 /c/whoop/

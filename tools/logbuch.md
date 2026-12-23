@@ -56,16 +56,18 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Kaufratgeber: Entscheidungsgrundlage in `tools/kaufratgeber.md` (10 Themen). Top 3: Walking Pad (9900 Suchen, sd 12), verstellbare Kurzhanteln (6600, sd 21), Klimmzugstange Türrahmen (14800, sd 22). Seite 1 für die Hauptbegriffe ist mit Autorität 2 vorerst unwahrscheinlich, Einstieg über Unterbegriffe. Format: Kaufberatung mit Hinweis „nicht selbst getestet", kein „Test" im Titel, nur Amazon-Suchlinks.
 - Entschieden: erster Kaufratgeber wird das Walking Pad, als Tagesbeitrag am 23.12.
 
-## 23.12.2026 – Tageslauf (Beitrag noch nicht online)
+## 23.12.2026 – Tageslauf
 
-- Kaufberatung „Walking Pad kaufen: Worauf es wirklich ankommt" ist geschrieben und geprüft (Urteil: veröffentlichen ja), aber NICHT online: Es fehlt das Titelbild. Fertiger Text liegt in `tools/entwuerfe/walking-pad-kaufen.html` (für die Veröffentlichung nach `content/` kopieren, Bild nach `assets/img/walking-pad-kaufen.webp`).
-- Grund: Gemini-Bilder meldet „402: prepayment credits are depleted". Haris muss in Google AI Studio Guthaben aufladen. Ersatzversuch über Higgsfield (1 von 4 Credits verbraucht, 3 übrig): Bild ist erzeugt (Job b2381fb0-6ea2-4ade-b128-ec76d85570bb), aber der Bild-Host d8j0ntlcm91z4.cloudfront.net ist im Netz der Umgebung nicht freigegeben. Freigabe bei Haris angefragt.
+- Online: erste Kaufberatung „Walking Pad kaufen: Worauf es wirklich ankommt" (Keyword „walking pad test" 9900 Suchen, sd 12; Unterbegriffe Schreibtisch, leise, 150 kg, Steigung, ohne Strom), https://greenbody.de/c/walking-pad-kaufen/ (ID 974). Hinweis „nicht selbst getestet", 7 Amazon-Suchlinks mit greenbodyde-21, keine Marken und Preise. Live geprüft: alle 7 Links mit richtigem tag/rel/target, Pflichtsatz einmal und nicht im JSON-LD, Theme-Hinweis auf Affiliate-Links oben sichtbar.
+- Prüfer hat u. a. die Schrittlängen-Studie (11 Personen) als Grundlage für die Lauffläche gestrichen, mechanische Laufbänder klar von Walking Pads getrennt und mehrere Studienaussagen genauer gefasst.
+- Bild: Gemini-Bilder meldet „402: prepayment credits are depleted". Ersatz über Higgsfield (1 Credit, 3 übrig); Haris hat dafür den Host d8j0ntlcm91z4.cloudfront.net freigegeben. Solange Gemini leer ist: Higgsfield reicht noch für höchstens 3 Bilder.
 - Technik: `check.py` erlaubt bei `type: ratgeber` Amazon-Links mit festen Regeln (nur www.amazon.de, tag greenbodyde-21, rel/target, Sternchen, höchstens 8, Pflichtsatz genau einmal vor den FAQ, Hinweis „nicht selbst getestet"). Regeln stehen auch in ARTIKEL.md.
 - Im Text fehlt bewusst der Abschnitt „Was unabhängige Tests sagen": test.de und andere Testportale sind von hier gesperrt.
+- Ubersuggest-Verbindung war am Ende des Laufs gestört (503), beim nächsten Lauf neu versuchen.
 
 Als Nächstes:
-- Zuerst: Walking-Pad-Beitrag veröffentlichen, sobald ein Titelbild da ist (Gemini wieder mit Guthaben oder Higgsfield-Host freigegeben). Nach dem Veröffentlichen auf der Live-Seite prüfen: rel/target der Amazon-Links erhalten, Pflichtsatz nicht im FAQ-JSON-LD, Theme-Hinweis auf Affiliate-Links oben sichtbar. Dann aus /c/schritte-pro-tag/ und /c/abnehmen-ohne-sport/ verlinken.
-- Ohne Bildwerkzeug kein neuer Beitrag: Dann den Tag für Arbeiten ohne Bild nutzen (Auffrischungen, interne Links, Rankings).
-- Danach weiter im Plan: #11 Schultertraining zuhause.
+- Morgen dran: #11 Schultertraining zuhause (Fitness) oder, falls kein Bild möglich ist, Arbeiten ohne Bild (Auffrischungen, interne Links).
+- Bilder: zuerst Gemini versuchen; bei 402 Higgsfield (model auto, 16:9, 1 Credit je Bild, höchstens 1 Bild pro Tag, Download-Host ist freigegeben). Sind beide leer: keinen neuen Beitrag, im Chat melden.
+- Nächster Kaufratgeber (frühestens in einer Woche, erst Wirkung ansehen): verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md`.
 - Rankings am 27.12. mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
 - Offen bei Haris: Gemini-Guthaben aufladen; Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto nachsehen; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
