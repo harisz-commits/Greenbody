@@ -65,9 +65,18 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Im Text fehlt bewusst der Abschnitt „Was unabhängige Tests sagen": test.de und andere Testportale sind von hier gesperrt.
 - Ubersuggest-Verbindung war am Ende des Laufs gestört (503), beim nächsten Lauf neu versuchen.
 
+## 24.12.2026 – Tageslauf
+
+- Online: „Schultertraining zuhause: Übungen mit und ohne Hanteln" (Keyword „schulter training zuhause", 720 Suchen, sd 18), https://greenbody.de/c/schultertraining-zuhause/. Plan Nr. 11 erledigt.
+- Prüfer hat u. a. die Übertragung der Bankdrück-Messung auf Liegestütze entschärft, Studiengrenzen ergänzt (Ha, Lopes, Singer), unsichere Übungstipps gestrichen und einen internen Link entfernt (jetzt 4).
+- Bild: Gemini weiter 402 (Guthaben leer), wieder Higgsfield, 1 Bild. Dort bleiben 2 Credits.
+- Ubersuggest: unverändert 273 Keywords, Daten noch Stand November; „besseres schlafen" 17, „ketorechner" 15.
+- Interne Links auf den Walking-Pad-Beitrag sind seit 23.12. gesetzt (schritte-pro-tag, abnehmen-ohne-sport, kalorienverbrauch-sport).
+
 Als Nächstes:
-- Morgen dran: #11 Schultertraining zuhause (Fitness) oder, falls kein Bild möglich ist, Arbeiten ohne Bild (Auffrischungen, interne Links).
-- Bilder: zuerst Gemini versuchen; bei 402 Higgsfield (model auto, 16:9, 1 Credit je Bild, höchstens 1 Bild pro Tag, Download-Host ist freigegeben). Sind beide leer: keinen neuen Beitrag, im Chat melden.
-- Nächster Kaufratgeber (frühestens in einer Woche, erst Wirkung ansehen): verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md`.
+- Morgen dran: #21 high protein low carb rezepte (1900, sd 16; /c/rezepte/ steht dafür schon auf Platz 52: vorher prüfen, ob eigener Beitrag oder Ausbau von /c/rezepte/ besser ist, kein zweiter Beitrag zum selben Hauptkeyword).
+- Bilder: zuerst Gemini versuchen; bei 402 Higgsfield (model auto, 16:9, 1 Credit je Bild, genau 1 Bild pro Tag). Higgsfield reicht noch für 2 Bilder, also bis 26.12. Sind beide leer: keinen neuen Beitrag, im Chat melden, Tag für Auffrischungen und interne Links nutzen.
+- Aus /c/liegestuetze/ und /c/brusttraining-zuhause/ auf den Schulter-Beitrag verlinken.
+- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md`.
 - Rankings am 27.12. mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
-- Offen bei Haris: Gemini-Guthaben aufladen; Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto nachsehen; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Offen bei Haris: Gemini-Guthaben aufladen (dringend); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
