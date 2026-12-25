@@ -73,10 +73,17 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Ubersuggest: unverändert 273 Keywords, Daten noch Stand November; „besseres schlafen" 17, „ketorechner" 15.
 - Interne Links auf den Walking-Pad-Beitrag sind seit 23.12. gesetzt (schritte-pro-tag, abnehmen-ohne-sport, kalorienverbrauch-sport).
 
+## 25.12.2026 – Tageslauf
+
+- Online: „Die beste Schlafposition: Rücken, Seite oder Bauch?" (Keyword „beste schlafposition", 2400 Suchen, sd 13), https://greenbody.de/c/beste-schlafposition/. Plan Nr. 23 erledigt.
+- Plan Nr. 21 (high protein low carb rezepte) als neuer Beitrag gestrichen: /c/rezepte/ (ID 486, „Low Carb & High Protein Rezepte") zielt selbst darauf. Besser diese Seite ausbauen.
+- Prüfer hat im Schwangerschafts-Abschnitt eine nicht gedeckte Beruhigungsaussage gestrichen, die Seltenheit später Totgeburten aus der Quelle ergänzt und mehrere Studienbeschreibungen genauer gefasst.
+- Interne Links auf den Schulter-Beitrag gesetzt: aus /c/liegestuetze/, /c/brusttraining-zuhause/, /c/muskelaufbau-zuhause/.
+- Bild: Gemini weiter 402, wieder Higgsfield (1 Bild). Dort bleibt 1 Credit.
+
 Als Nächstes:
-- Morgen dran: #21 high protein low carb rezepte (1900, sd 16; /c/rezepte/ steht dafür schon auf Platz 52: vorher prüfen, ob eigener Beitrag oder Ausbau von /c/rezepte/ besser ist, kein zweiter Beitrag zum selben Hauptkeyword).
-- Bilder: zuerst Gemini versuchen; bei 402 Higgsfield (model auto, 16:9, 1 Credit je Bild, genau 1 Bild pro Tag). Higgsfield reicht noch für 2 Bilder, also bis 26.12. Sind beide leer: keinen neuen Beitrag, im Chat melden, Tag für Auffrischungen und interne Links nutzen.
-- Aus /c/liegestuetze/ und /c/brusttraining-zuhause/ auf den Schulter-Beitrag verlinken.
-- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md`.
+- Morgen dran: #26 schlafmangel symptome (2900, sd 16, Schlaf). Von /c/schlafhygiene/ und /c/besser-schlafen-die-besten-tipps/ auf /c/beste-schlafposition/ verlinken.
+- Bilder: zuerst Gemini versuchen; bei 402 Higgsfield (model auto, 16:9, genau 1 Bild). Higgsfield hat noch 1 Credit, reicht also nur für den 26.12. Sind beide leer: keinen neuen Beitrag, im Chat melden, stattdessen Arbeiten ohne Bild: /c/rezepte/ für „high protein low carb rezepte" ausbauen, interne Links, Auffrischungen.
 - Rankings am 27.12. mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
-- Offen bei Haris: Gemini-Guthaben aufladen (dringend); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md`.
+- Offen bei Haris: Gemini-Guthaben aufladen (dringend, ab 27.12. sonst kein neuer Beitrag); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.

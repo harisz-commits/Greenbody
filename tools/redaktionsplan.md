@@ -19,10 +19,10 @@ Status: `offen`, `erledigt` (mit Datum und Datei), `gestrichen` (mit Grund).
 | 10 | frau muskelaufbau ernährung | 720 | 21 | Ernährung | Muskelaufbau für Frauen: die richtige Ernährung | erledigt 21.12.2026, muskelaufbau-frauen-ernaehrung.html |
 | 22 | schlafhygiene | 2900 | 11 | Schlaf | Schlafhygiene: 10 Regeln für besseren Schlaf | erledigt 22.12.2026, schlafhygiene.html |
 | 11 | schulter training zuhause | 720 | 18 | Fitness | Schultertraining zuhause: Übungen mit und ohne Hanteln | erledigt 24.12.2026, schultertraining-zuhause.html |
-| 21 | high protein low carb rezepte | 1900 | 16 | Keto & Low Carb | High Protein Low Carb: 12 Rezepte für jeden Tag | offen (Rezepte-Übersicht steht dafür schon auf Platz 52; aus den vorhandenen Rezept-Beiträgen verlinken) |
+| 21 | high protein low carb rezepte | 1900 | 16 | Keto & Low Carb | High Protein Low Carb: 12 Rezepte für jeden Tag | gestrichen als neuer Beitrag (25.12.): /c/rezepte/ zielt selbst auf dieses Keyword (Platz 52); stattdessen /c/rezepte/ ausbauen |
 | 12 | intervallfasten kaffee | 590 | 31 | Ernährung | Kaffee beim Intervallfasten: was erlaubt ist | offen |
 | 14 | intervallfasten zeiten | 1000 | 10 | Ernährung | Intervallfasten: die besten Zeiten für deinen Alltag | gestrichen: live deckt /c/intervallfasten/ das als Hauptthema ab (Methodenvergleich mit eigenem Abschnitt „Intervallfasten Zeiten: Beispiele für jede Methode“ samt Zeiten-Tabelle), zweiter Beitrag würde kannibalisieren |
-| 23 | beste schlafposition | 2400 | 13 | Schlaf | Die beste Schlafposition: Rücken, Seite oder Bauch? | offen |
+| 23 | beste schlafposition | 2400 | 13 | Schlaf | Die beste Schlafposition: Rücken, Seite oder Bauch? | erledigt 25.12.2026, beste-schlafposition.html |
 | 13 | unterer rücken training zuhause | 480 | 29 | Fitness | Unteren Rücken zuhause trainieren | offen |
 | 24 | low carb frühstück | 6600 | 15 | Keto & Low Carb | Low Carb Frühstück: 12 Ideen, die lange satt machen | offen |
 | 25 | eiweißreiches frühstück | 1600 | 15 | Ernährung | Eiweißreiches Frühstück: 10 Ideen mit mindestens 20 g Protein | offen |
