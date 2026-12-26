@@ -26,7 +26,7 @@ Status: `offen`, `erledigt` (mit Datum und Datei), `gestrichen` (mit Grund).
 | 13 | unterer rücken training zuhause | 480 | 29 | Fitness | Unteren Rücken zuhause trainieren | offen |
 | 24 | low carb frühstück | 6600 | 15 | Keto & Low Carb | Low Carb Frühstück: 12 Ideen, die lange satt machen | offen |
 | 25 | eiweißreiches frühstück | 1600 | 15 | Ernährung | Eiweißreiches Frühstück: 10 Ideen mit mindestens 20 g Protein | offen |
-| 26 | schlafmangel symptome | 2900 | 16 | Schlaf | Schlafmangel: Symptome, Folgen und was hilft | offen |
+| 26 | schlafmangel symptome | 2900 | 16 | Schlaf | Schlafmangel: Symptome, Folgen und was hilft | erledigt 26.12.2026, schlafmangel-symptome.html |
 | 27 | kniebeugen | 22200 | 17 | Fitness | Kniebeugen richtig machen: Technik, Varianten, Fehler | offen |
 | 28 | keto diät plan 7 tage | 1300 | 16 | Keto & Low Carb | Keto-Diät-Plan: 7 Tage mit Einkaufsliste | offen |
 | 18 | intervallfasten 5/2 | 590 | 31 | Ernährung | Intervallfasten 5:2: So funktioniert die Methode | offen (live in /c/intervallfasten/ nur als Abschnitt von rund 300 Wörtern; wie bei 14:10 und 16:8 eigener, tieferer Beitrag, auf /c/intervallfasten/ verlinken) |

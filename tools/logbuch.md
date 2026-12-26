@@ -81,9 +81,19 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Interne Links auf den Schulter-Beitrag gesetzt: aus /c/liegestuetze/, /c/brusttraining-zuhause/, /c/muskelaufbau-zuhause/.
 - Bild: Gemini weiter 402, wieder Higgsfield (1 Bild). Dort bleibt 1 Credit.
 
+## 26.12.2026 – Tageslauf
+
+- Online: „Schlafmangel: Symptome, Folgen und was hilft" (Keyword „schlafmangel symptome", 2900 Suchen, sd 16), https://greenbody.de/c/schlafmangel-symptome/. Plan Nr. 26 erledigt.
+- Prüfer hat „Reizbarkeit" gestrichen (keine verlinkte Quelle trägt es), die Wochenend-Nachholstudie (Cheung 2025) korrekt dargestellt und den Geltungsbereich der 7-Stunden-Empfehlung (18 bis 60 Jahre) ergänzt.
+- Interne Links auf /c/beste-schlafposition/ gesetzt: aus /c/schlafhygiene/, /c/besser-schlafen-die-besten-tipps/, /c/schnarchen/, /c/ruecken-staerken/.
+- Bild: Gemini weiter 402. Letzter Higgsfield-Credit verbraucht. BEIDE BILDWERKZEUGE SIND JETZT LEER.
+
 Als Nächstes:
-- Morgen dran: #26 schlafmangel symptome (2900, sd 16, Schlaf). Von /c/schlafhygiene/ und /c/besser-schlafen-die-besten-tipps/ auf /c/beste-schlafposition/ verlinken.
-- Bilder: zuerst Gemini versuchen; bei 402 Higgsfield (model auto, 16:9, genau 1 Bild). Higgsfield hat noch 1 Credit, reicht also nur für den 26.12. Sind beide leer: keinen neuen Beitrag, im Chat melden, stattdessen Arbeiten ohne Bild: /c/rezepte/ für „high protein low carb rezepte" ausbauen, interne Links, Auffrischungen.
-- Rankings am 27.12. mit `domain_keywords` ansehen (Ausgangswerte im Eintrag vom 19.12.).
-- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md`.
-- Offen bei Haris: Gemini-Guthaben aufladen (dringend, ab 27.12. sonst kein neuer Beitrag); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Zuerst Bild prüfen: Gemini einmal versuchen. Geht es wieder: #27 kniebeugen (22200, sd 17, Fitness). Higgsfield nur, wenn `balance` mindestens 1 Credit zeigt.
+- Ohne Bildwerkzeug KEIN neuer Beitrag (nichts Halbfertiges, kein Beitrag ohne Titelbild). Dann stattdessen, alles ohne Bild:
+  1. /c/rezepte/ (ID 486) für „high protein low carb rezepte" (1900, Platz 52) ausbauen: Titel/Einstieg auf das Keyword, FAQ, interne Links; nur belegbare Angaben, keine erfundenen Nährwerte.
+  2. Rankings mit `domain_keywords` ansehen (fällig 27.12., Ausgangswerte im Eintrag vom 19.12.).
+  3. Von /c/schlafhygiene/, /c/besser-einschlafen/, /c/durchschlafen/ auf /c/schlafmangel-symptome/ verlinken.
+  4. Ältere Beiträge mit Rang 30 bis 60 auffrischen.
+- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md` (braucht ebenfalls ein Bild).
+- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
