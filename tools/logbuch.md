@@ -88,12 +88,20 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Interne Links auf /c/beste-schlafposition/ gesetzt: aus /c/schlafhygiene/, /c/besser-schlafen-die-besten-tipps/, /c/schnarchen/, /c/ruecken-staerken/.
 - Bild: Gemini weiter 402. Letzter Higgsfield-Credit verbraucht. BEIDE BILDWERKZEUGE SIND JETZT LEER.
 
+## 27.12.2026 – Tageslauf (kein neuer Beitrag: kein Titelbild möglich)
+
+- Gemini-Bilder: 402 „prepayment credits are depleted". Higgsfield: 0 Credits. Deshalb nichts veröffentlicht.
+- Kniebeugen-Artikel (22200 Suchen) geschrieben und unabhängig geprüft, liegt fertig in `tools/entwuerfe/kniebeugen.html`. Zum Veröffentlichen: Bild erzeugen (Prompt siehe unten), Datei nach `content/` verschieben, `date`/`updated` auf den Tag setzen, build/check, wp_post. Bild-Prompt: „editorial photo, bright living room in natural daylight, a person doing a bodyweight squat at the bottom position on an exercise mat, seen from the side and slightly behind so the face is not visible, thighs about parallel to the floor, heels flat, back straight, arms extended forward, plain sportswear without logos, wooden floor, green plant, light and airy, no text, no logos".
+- /c/rezepte/ (ID 486) ausgebaut für „high protein low carb rezepte" (Platz 52): neuer Einstieg, Abschnitte „High Protein Mittagessen" und „Was hat viel Eiweiß und wenig Kohlenhydrate?" (Tabelle, Werte aus /c/eiweissreiche-lebensmittel/ und /c/kohlenhydrate-tabelle/), 3 neue FAQ (jetzt 9), 3 neue interne Links, Rezeptzahl 26 → 27 korrigiert; 2619 → 3308 Wörter. Live geprüft.
+- Interne Links auf /c/schlafmangel-symptome/: aus /c/besser-einschlafen/, /c/durchschlafen/, /c/schlafphasen/, /c/schnell-einschlafen/.
+- Rankings (domain_keywords, 100 Zeilen): unverändert gegenüber 19.12., Ubersuggest-Daten noch Stand November. „besseres schlafen" 17, „ketorechner" 15, „ketonwerte messen" 31, „ketose geruch" 32, „ketonwert tabelle" 43, „low fat high protein rezepte" 45, „high protein low carb rezepte" 52. Auffällig: /ketose/ rankt für viele Keton-Suchen auf 30 bis 60 → Kandidat für Auffrischung.
+
 Als Nächstes:
-- Zuerst Bild prüfen: Gemini einmal versuchen. Geht es wieder: #27 kniebeugen (22200, sd 17, Fitness). Higgsfield nur, wenn `balance` mindestens 1 Credit zeigt.
-- Ohne Bildwerkzeug KEIN neuer Beitrag (nichts Halbfertiges, kein Beitrag ohne Titelbild). Dann stattdessen, alles ohne Bild:
-  1. /c/rezepte/ (ID 486) für „high protein low carb rezepte" (1900, Platz 52) ausbauen: Titel/Einstieg auf das Keyword, FAQ, interne Links; nur belegbare Angaben, keine erfundenen Nährwerte.
-  2. Rankings mit `domain_keywords` ansehen (fällig 27.12., Ausgangswerte im Eintrag vom 19.12.).
-  3. Von /c/schlafhygiene/, /c/besser-einschlafen/, /c/durchschlafen/ auf /c/schlafmangel-symptome/ verlinken.
-  4. Ältere Beiträge mit Rang 30 bis 60 auffrischen.
-- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln, siehe `tools/kaufratgeber.md` (braucht ebenfalls ein Bild).
-- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Zuerst Bild prüfen: Gemini einmal versuchen (Higgsfield nur, wenn `balance` mindestens 1 Credit zeigt). Geht es: Kniebeugen-Entwurf veröffentlichen (siehe oben), kein neuer Text nötig.
+- Ohne Bild weiter KEIN neuer Beitrag. Dann stattdessen:
+  1. /ketose/ (Seite) auffrischen für „ketonwerte messen" (31), „ketose geruch" (32), „ketonwert tabelle" (43), „fasten ketose" (46), „wann setzt die ketose ein" (47): fehlende Abschnitte/FAQ ergänzen, nur Belegtes.
+  2. In /c/rezepte/ „Mehr als 100 Lebensmittel" korrigieren (der verlinkte Beitrag nennt 80).
+  3. Nächsten Entwurf vorbereiten und prüfen lassen (#24 low carb frühstück 6600 oder #29 schlafzimmer temperatur 1900), damit nach dem Aufladen jeden Tag einer rausgehen kann. Höchstens ein Beitrag pro Tag bleibt.
+- Rankings wieder am 3.1. ansehen (Ubersuggest braucht Zeit für die Dezember-Beiträge).
+- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln (braucht ebenfalls ein Bild).
+- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge seit 27.12.); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
