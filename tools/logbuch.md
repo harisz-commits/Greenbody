@@ -96,12 +96,20 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - Interne Links auf /c/schlafmangel-symptome/: aus /c/besser-einschlafen/, /c/durchschlafen/, /c/schlafphasen/, /c/schnell-einschlafen/.
 - Rankings (domain_keywords, 100 Zeilen): unverändert gegenüber 19.12., Ubersuggest-Daten noch Stand November. „besseres schlafen" 17, „ketorechner" 15, „ketonwerte messen" 31, „ketose geruch" 32, „ketonwert tabelle" 43, „low fat high protein rezepte" 45, „high protein low carb rezepte" 52. Auffällig: /ketose/ rankt für viele Keton-Suchen auf 30 bis 60 → Kandidat für Auffrischung.
 
+## 28.12.2026 – Tageslauf (kein neuer Beitrag: kein Titelbild möglich)
+
+- Gemini-Bilder weiter 402, Higgsfield 0 Credits. Nichts Neues veröffentlicht.
+- Zweiter Entwurf fertig und unabhängig geprüft: `tools/entwuerfe/schlafzimmer-temperatur.html` („schlafzimmer temperatur", 1900). Bild-Idee: helles Schlafzimmer am Morgen, leicht geöffnetes Fenster, Bett mit weißer und salbeigrüner Wäsche, Zimmerthermometer OHNE lesbare Ziffern oder gar keins, Pflanze, keine Person nötig, kein Text.
+- /ketose/ (Seite 246) ausgebaut, 2424 → rund 3500 Wörter: Ketone im Urin (Bedeutung, Ursachen, wann abklären, Notfall-Kasten Ketoazidose), Ketonwerte nach Fastendauer und nach Situation, „Ab wann Fettverbrennung", Geruch, Messablauf, 4 neue FAQ (jetzt 10), 2 neue interne Links. Danach unabhängig geprüft: 17 kleine Korrekturen (Einschränkungen und deutlichere Sicherheitshinweise), keine falschen Zahlen. Quellen: PMC13762781, PMC4962163, PMC8656040, PMC10899420, PMC7416001, PMC11272983 (im Fließtext verlinkt; die Theme-Quellenliste ist per REST nicht erreichbar).
+- /c/rezepte/: „Mehr als 100 Lebensmittel" → „Werte für 80 Lebensmittel" korrigiert.
+
 Als Nächstes:
-- Zuerst Bild prüfen: Gemini einmal versuchen (Higgsfield nur, wenn `balance` mindestens 1 Credit zeigt). Geht es: Kniebeugen-Entwurf veröffentlichen (siehe oben), kein neuer Text nötig.
-- Ohne Bild weiter KEIN neuer Beitrag. Dann stattdessen:
-  1. /ketose/ (Seite) auffrischen für „ketonwerte messen" (31), „ketose geruch" (32), „ketonwert tabelle" (43), „fasten ketose" (46), „wann setzt die ketose ein" (47): fehlende Abschnitte/FAQ ergänzen, nur Belegtes.
-  2. In /c/rezepte/ „Mehr als 100 Lebensmittel" korrigieren (der verlinkte Beitrag nennt 80).
-  3. Nächsten Entwurf vorbereiten und prüfen lassen (#24 low carb frühstück 6600 oder #29 schlafzimmer temperatur 1900), damit nach dem Aufladen jeden Tag einer rausgehen kann. Höchstens ein Beitrag pro Tag bleibt.
-- Rankings wieder am 3.1. ansehen (Ubersuggest braucht Zeit für die Dezember-Beiträge).
-- Nächster Kaufratgeber frühestens ab 30.12.: verstellbare Kurzhanteln (braucht ebenfalls ein Bild).
-- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge seit 27.12.); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Zuerst Bild prüfen: Gemini einmal versuchen (Higgsfield nur, wenn `balance` mindestens 1 Credit zeigt). Geht es: Kniebeugen-Entwurf veröffentlichen (Bild-Prompt im Eintrag vom 27.12.; Datei nach `content/`, Datum anpassen, build/check, wp_post), am Tag darauf Schlafzimmer-Temperatur. Immer nur ein Beitrag pro Tag.
+- Ohne Bild weiter KEIN neuer Beitrag. Es liegen zwei fertige Entwürfe bereit, das reicht vorerst: keinen dritten schreiben. Stattdessen bestehende Seiten verbessern:
+  1. /c/besser-schlafen-die-besten-tipps/ („besseres schlafen" Platz 17, 1900): prüfen, was den Top 10 fehlt (serp_analysis), gezielt ergänzen.
+  2. Startseite / /keto-rechner/ für „ketorechner" (Platz 15, 390): Titel, Einstieg, FAQ prüfen.
+  3. /ketose/: alte FAQ „Ist Ketose gefährlich?" um Schwangerschaft/Stillzeit ergänzen; ältere Tabelle nennt „höchstens 7 bis 8 mmol/l" bei Keto, Kolb nennt bis 5: Quelle prüfen und angleichen.
+  4. /c/rezepte/: Angabe „über 100 Lebensmittel" bei der Kohlenhydrate-Tabelle nachzählen.
+- Rankings wieder am 3.1. ansehen.
+- Nächster Kaufratgeber (verstellbare Kurzhanteln) erst, wenn Bilder wieder gehen.
+- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge seit 27.12.); im Backend bei /ketose/ fünf neue Quellen in die Quellenliste eintragen (PMC13762781, PMC4962163, PMC8656040, PMC10899420, PMC7416001); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
