@@ -103,13 +103,18 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - /ketose/ (Seite 246) ausgebaut, 2424 → rund 3500 Wörter: Ketone im Urin (Bedeutung, Ursachen, wann abklären, Notfall-Kasten Ketoazidose), Ketonwerte nach Fastendauer und nach Situation, „Ab wann Fettverbrennung", Geruch, Messablauf, 4 neue FAQ (jetzt 10), 2 neue interne Links. Danach unabhängig geprüft: 17 kleine Korrekturen (Einschränkungen und deutlichere Sicherheitshinweise), keine falschen Zahlen. Quellen: PMC13762781, PMC4962163, PMC8656040, PMC10899420, PMC7416001, PMC11272983 (im Fließtext verlinkt; die Theme-Quellenliste ist per REST nicht erreichbar).
 - /c/rezepte/: „Mehr als 100 Lebensmittel" → „Werte für 80 Lebensmittel" korrigiert.
 
+## 29.12.2026 – Tageslauf (kein neuer Beitrag: kein Titelbild möglich, dritter Tag)
+
+- Gemini-Bilder weiter 402, Higgsfield 0 Credits. Zwei fertige Entwürfe warten (kniebeugen, schlafzimmer-temperatur).
+- /c/besser-schlafen-die-besten-tipps/ (ID 90, „besseres schlafen" Platz 17) ergänzt, 4401 → rund 4900 Wörter: Checkliste „Was hilft beim Schlafen?", Nikotin, Wechseljahre (SWAN, MsFLASH), Schlaftagebuch, FAQ schwere Decke (jetzt 9), Links auf /c/schlafhygiene/ und /c/schlafmangel-symptome/. Unabhängig geprüft, 3 Korrekturen (MsFLASH-Aussage zu Hitzewallungen, Einschränkungen und Kinderwarnung bei schweren Decken, Tipp 10 „deutlich" → „moderat"). 11 Amazon-Links unverändert.
+- Lage in den Suchergebnissen: Top 10 für „besseres schlafen" sind fast nur Krankenkassen, Behörden, Stiftungen (Domain-Stärke 38 bis 89, wir 2). Text allein reicht dort kaum; die Seite braucht Links von außen und Keywords mit schwächerer Konkurrenz.
+
 Als Nächstes:
 - Zuerst Bild prüfen: Gemini einmal versuchen (Higgsfield nur, wenn `balance` mindestens 1 Credit zeigt). Geht es: Kniebeugen-Entwurf veröffentlichen (Bild-Prompt im Eintrag vom 27.12.; Datei nach `content/`, Datum anpassen, build/check, wp_post), am Tag darauf Schlafzimmer-Temperatur. Immer nur ein Beitrag pro Tag.
-- Ohne Bild weiter KEIN neuer Beitrag. Es liegen zwei fertige Entwürfe bereit, das reicht vorerst: keinen dritten schreiben. Stattdessen bestehende Seiten verbessern:
-  1. /c/besser-schlafen-die-besten-tipps/ („besseres schlafen" Platz 17, 1900): prüfen, was den Top 10 fehlt (serp_analysis), gezielt ergänzen.
-  2. Startseite / /keto-rechner/ für „ketorechner" (Platz 15, 390): Titel, Einstieg, FAQ prüfen.
-  3. /ketose/: alte FAQ „Ist Ketose gefährlich?" um Schwangerschaft/Stillzeit ergänzen; ältere Tabelle nennt „höchstens 7 bis 8 mmol/l" bei Keto, Kolb nennt bis 5: Quelle prüfen und angleichen.
-  4. /c/rezepte/: Angabe „über 100 Lebensmittel" bei der Kohlenhydrate-Tabelle nachzählen.
+- Ohne Bild weiter KEIN neuer Beitrag, keinen dritten Entwurf. Stattdessen:
+  1. Startseite / /keto-rechner/ für „ketorechner" (Platz 15, 390, sd 11: schwache Konkurrenz, beste Chance auf Top 10): Titel, Einstieg, FAQ prüfen und ergänzen.
+  2. /ketose/: alte FAQ „Ist Ketose gefährlich?" um Schwangerschaft/Stillzeit ergänzen; ältere Tabelle „höchstens 7 bis 8 mmol/l" bei Keto gegen Quelle prüfen.
+  3. /c/rezepte/: „über 100 Lebensmittel" bei der Kohlenhydrate-Tabelle nachzählen.
+  4. Linkaufbau vorbereiten: Liste der 25 verweisenden Domains ansehen (Ubersuggest linking_domains) und 5 bis 10 realistische, kostenlose Linkquellen für Haris zusammenstellen (keine Käufe, keine Konten anlegen, nur Vorschlagsliste in tools/).
 - Rankings wieder am 3.1. ansehen.
-- Nächster Kaufratgeber (verstellbare Kurzhanteln) erst, wenn Bilder wieder gehen.
-- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge seit 27.12.); im Backend bei /ketose/ fünf neue Quellen in die Quellenliste eintragen (PMC13762781, PMC4962163, PMC8656040, PMC10899420, PMC7416001); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge seit 27.12.); im Backend Quellenlisten nachtragen (/ketose/: PMC13762781, PMC4962163, PMC8656040, PMC10899420, PMC7416001; Besser schlafen: PMC4400203, PMC12428155, PMC4935624, PMC7970589, PMC11056563, PMC10021100); Amazon-Provision und Obergrenze für Sportgeräte im Partnerkonto; die sieben Walking-Pad-Suchlinks im Browser ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
