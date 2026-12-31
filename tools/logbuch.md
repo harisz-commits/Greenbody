@@ -116,12 +116,21 @@ Neueste Einträge oben. Pro Lauf: was gemacht wurde, Zahlen, was als Nächstes a
 - `tools/linkaufbau.md` neu: 12 kostenlose Schritte zu ersten Links, 2 Mustermails. Ubersuggest liefert keine Einzellisten der verweisenden Domains (nur Summen) → Search Console nötig.
 - Betreiber laut Impressum: greenbody e.U., Wien (für Verzeichnisse und Linkaufbau relevant).
 
+## 31.12.2026 – Tageslauf (kein neuer Beitrag: kein Titelbild möglich, fünfter Tag)
+
+- Gemini-Bilder weiter 402 (Higgsfield zuletzt 0 Credits). Zwei fertige Entwürfe warten (kniebeugen, schlafzimmer-temperatur).
+- Keto-Seiten bereinigt und die Ergänzungen vom 30.12. unabhängig gegengeprüft (alle Zahlen und Verweise stimmen):
+  - /keto-rechner/ (288): Eiweißspanne erklärt (Harvard 10–20 %, Guide 15–25 %), Beispieltabelle auf 30 g KH umgerechnet (1.500 kcal → 107 g Fett, 2.600 kcal → 229 g Fett).
+  - /rechner/ (289): „Sieben Rechner" → „Zehn Rechner" (zehn Seiten gezählt).
+  - /ketose/ (246): FAQ „Ist Ketose gefährlich?" um Schwangere/Stillende ergänzt; Tabelle: ketogene Ernährung bis etwa 5 mmol/l (Kolb, PMC8656040), sehr kalorienarme Keto-Diät oder wochenlanges Fasten höchstens etwa 7 bis 8 (Paoli PMC3826507, Meoli PMC10899420).
+
 Als Nächstes:
 - Zuerst Bild prüfen: Gemini einmal versuchen (Higgsfield nur, wenn `balance` mindestens 1 Credit zeigt). Geht es: Kniebeugen-Entwurf veröffentlichen (Bild-Prompt im Eintrag vom 27.12.; Datei nach `content/`, Datum anpassen, build/check, wp_post), am Tag darauf Schlafzimmer-Temperatur. Immer nur ein Beitrag pro Tag.
 - Ohne Bild weiter KEIN neuer Beitrag, keinen dritten Entwurf. Stattdessen (je Lauf 1 bis 2):
-  1. Unstimmigkeiten bereinigen: /keto-rechner/ nennt 10–20 % Eiweiß (Harvard), /die-ketogene-diaet/ 15–25 %; Beispieltabelle auf /keto-rechner/ nutzt 25 und 40 g KH, die der Rechner nicht anbietet; /rechner/ sagt „Sieben Rechner", Startseite listet 10; /ketose/ „höchstens 7 bis 8 mmol/l" gegen Quelle prüfen und FAQ „Ist Ketose gefährlich?" um Schwangerschaft/Stillzeit ergänzen; /c/rezepte/ „über 100 Lebensmittel" bei der Kohlenhydrate-Tabelle (laut linkaufbau.md 144, stimmt also vermutlich).
-  2. Zitierfähige Zahlenübersicht aus den eigenen Tabellen als Linkmagnet vorbereiten (vorher Nutzungsbedingungen des Bundeslebensmittelschlüssels klären; als Entwurf, braucht Bild).
-  3. Weitere Seiten mit schwacher Konkurrenz stärken: /c/chia-pudding/ („chiapudding rezept mit skyr" 73), /welches-gemuese-bei-der-ketogenen-diaet/ (mehrere Suchen 66 bis 100), /grundumsatz-rechner/.
-- Rankings wieder am 3.1. ansehen.
-- Vorschläge an Haris, nicht umgesetzt (brauchen seine Entscheidung bzw. Backend): Title von /keto-rechner/ auf „Keto-Rechner: Kalorien & Makros kostenlos berechnen"; Keto-Rechner auf der Startseite weiter oben mit Beschreibung; Rechner um Größe/Alter/Geschlecht/Aktivität erweitern (Theme/Plugin-Code, nicht per REST); /keto-rechner/ in der Search Console neu einreichen.
-- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge seit 27.12.); `tools/linkaufbau.md` Schritte 1 bis 3; im Backend Quellenlisten nachtragen (/ketose/: PMC13762781, PMC4962163, PMC8656040, PMC10899420, PMC7416001; Besser schlafen: PMC4400203, PMC12428155, PMC4935624, PMC7970589, PMC11056563, PMC10021100); Amazon-Provision und Obergrenze für Sportgeräte; die sieben Walking-Pad-Suchlinks ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
+  1. /die-ketogene-diaet/: Die Quelle Gershuni 2018 (PMC6472268) trägt weder 15–25 % Eiweiß noch 70–80 % Fett (dort nur 5–10 % KH, 1–1,5 g Eiweiß/kg). Passende Quelle suchen (PMC) oder Angabe an belegte Werte angleichen; Grafik-Alt-Text (20–25 %) und Tabelle (15–25 %) angleichen. Danach /keto-rechner/ entsprechend nachziehen.
+  2. /keto-rechner/: „nach zwei bis vier Tagen" bis zur Ketose vs. „drei bis vier" auf /ketose/ und im Guide angleichen (Quelle prüfen). /rechner/: Tabellenzeile Keto-Rechner nennt falsche Eingaben („Körperdaten, Alltag, Ziel" statt Kalorien, Gewicht, Kohlenhydrate).
+  3. Weitere Seiten mit schwacher Konkurrenz stärken: /welches-gemuese-bei-der-ketogenen-diaet/, /c/chia-pudding/, /grundumsatz-rechner/.
+  4. Zitierfähige Zahlenübersicht als Linkmagnet (Entwurf; Nutzungsbedingungen Bundeslebensmittelschlüssel klären).
+- 3.1.: Rankings ansehen (domain_overview, domain_keywords).
+- Vorschläge an Haris, nicht umgesetzt: Title von /keto-rechner/ auf „Keto-Rechner: Kalorien & Makros kostenlos berechnen"; Keto-Rechner auf der Startseite weiter oben; Rechner um Größe/Alter/Geschlecht/Aktivität erweitern (Theme-Code); /keto-rechner/ in der Search Console neu einreichen.
+- Offen bei Haris: Gemini-Guthaben aufladen (blockiert neue Beiträge seit 27.12.); `tools/linkaufbau.md` Schritte 1 bis 3; im Backend Quellenlisten nachtragen (/ketose/: PMC13762781, PMC4962163, PMC8656040, PMC10899420, PMC7416001, PMC3826507; Besser schlafen: PMC4400203, PMC12428155, PMC4935624, PMC7970589, PMC11056563, PMC10021100); Amazon-Provision und Obergrenze für Sportgeräte; die sieben Walking-Pad-Suchlinks ansehen; Madigan-Quellenlink im Backend; Preisquelle „Amazon.de (26.10.2026)" unter der Waagen-Tabelle.
