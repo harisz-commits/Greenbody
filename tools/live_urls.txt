@@ -64,6 +64,7 @@
 /c/keto-lebensmittel-liste/
 /c/ketose-messgeraet/
 /c/ketose-und-intervallfasten/
+/c/kniebeugen/
 /c/koerperfettwaage/
 /c/kohlenhydrate-tabelle/
 /c/krafttraining-anfaenger/
