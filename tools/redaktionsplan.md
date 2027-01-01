@@ -27,7 +27,7 @@ Status: `offen`, `erledigt` (mit Datum und Datei), `gestrichen` (mit Grund).
 | 24 | low carb frühstück | 6600 | 15 | Keto & Low Carb | Low Carb Frühstück: 12 Ideen, die lange satt machen | offen |
 | 25 | eiweißreiches frühstück | 1600 | 15 | Ernährung | Eiweißreiches Frühstück: 10 Ideen mit mindestens 20 g Protein | offen |
 | 26 | schlafmangel symptome | 2900 | 16 | Schlaf | Schlafmangel: Symptome, Folgen und was hilft | erledigt 26.12.2026, schlafmangel-symptome.html |
-| 27 | kniebeugen | 22200 | 17 | Fitness | Kniebeugen richtig machen: Technik, Varianten, Fehler | Entwurf fertig und geprüft (27.12.), tools/entwuerfe/kniebeugen.html; wartet auf Titelbild |
+| 27 | kniebeugen | 22200 | 17 | Fitness | Kniebeugen richtig machen: Technik, Varianten, Fehler | erledigt 1.1.2027, /c/kniebeugen/ (ID 1020) |
 | 28 | keto diät plan 7 tage | 1300 | 16 | Keto & Low Carb | Keto-Diät-Plan: 7 Tage mit Einkaufsliste | offen |
 | 18 | intervallfasten 5/2 | 590 | 31 | Ernährung | Intervallfasten 5:2: So funktioniert die Methode | offen (live in /c/intervallfasten/ nur als Abschnitt von rund 300 Wörtern; wie bei 14:10 und 16:8 eigener, tieferer Beitrag, auf /c/intervallfasten/ verlinken) |
 | 29 | schlafzimmer temperatur | 1900 | 15 | Schlaf | Schlafzimmer-Temperatur: So warm sollte es nachts sein | Entwurf fertig und geprüft (28.12.), tools/entwuerfe/schlafzimmer-temperatur.html; wartet auf Titelbild |
